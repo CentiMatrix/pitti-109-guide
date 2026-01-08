@@ -1,0 +1,1299 @@
+{
+  "ACC": {
+    "info": {
+      "name": "配饰",
+      "icon": "💎",
+      "en": "Accessories"
+    },
+    "brands": [
+      {
+        "id": "[ACC]_BARBARULO_intel",
+        "name": "BARBARULO NAPOLI",
+        "category": "ACC",
+        "stars": 5,
+        "tagline": "始于 1894 年的珠宝世家，将那不勒斯的文化底蕴浓缩于方英寸间，是全球萨托利尔风格不可或缺的最后点缀。",
+        "stand": "O/23",
+        "website": "https://www.gemellidapolso.it",
+        "pros": [
+          {
+            "title": "纯正手工",
+            "desc": "坚持那不勒斯本土精工手作，袖扣反面细节处理与正面同等精美。"
+          },
+          {
+            "title": "专利设计",
+            "desc": "独特的\"鲸尾锁\"（带 9K 金嵌件）和注册专利的饰钉结构。"
+          },
+          {
+            "title": "材质多样性",
+            "desc": "Vezzo 领口链系列拥有超过 5000 种模块化组合，傲视全球。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "规模限制",
+            "desc": "家族式精品作坊模式，在大规模商业扩张与产能方面天然受限。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "银质/珐琅袖扣",
+            "range": "€200 - €500"
+          },
+          {
+            "item": "18K 金/贵重宝石款",
+            "range": "€1,500 - €3,000"
+          }
+        ],
+        "style": "Neapolitan Glamour (那不勒斯魅力)、Jewelry Tailoring.",
+        "recommended": "穿那不勒斯西装、追求极致细节统一感、相信\"魔鬼在于细节\"的本格派绅士。"
+      },
+      {
+        "id": "[ACC]_TATEOSSIAN_intel",
+        "name": "TATEOSSIAN LONDON",
+        "category": "ACC",
+        "stars": 5,
+        "tagline": "伦敦首屈一指的男士配饰品牌，以科学材质（陨石、恐龙骨）与机械美学重新定义了袖扣与珠宝。",
+        "stand": "T/11",
+        "website": "https://www.tateossian.com",
+        "pros": [
+          {
+            "title": "材质创新",
+            "desc": "善于利用非传统材质（积碳、纤维光学玻璃、陨石等），设计极具辨识度与谈资。"
+          },
+          {
+            "title": "机械感设计",
+            "desc": "许多袖扣具有可滑动的精密齿轮等机械结构，将静态配饰动态化。"
+          },
+          {
+            "title": "全球分销能力",
+            "desc": "遍布 70 多个国家，1000 多个高端零售点，渠道力极其强悍。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "线上服务评价",
+            "desc": "在某些第三方评价平台上，其直营电商的客户服务体验存在负面反馈。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "袖扣",
+            "range": "€150 - €600"
+          },
+          {
+            "item": "手链/项链",
+            "range": "€200 - €800"
+          }
+        ],
+        "style": "Modern Alchemist (现代炼金术士)、Geek Chic.",
+        "recommended": "追求独特性、喜欢科学/奇趣材质，并希望通过袖扣等细节展示个性的男士。"
+      },
+      {
+        "id": "[ACC]_PASOTTI_intel",
+        "name": "[ACC] PASOTTI",
+        "category": "ACC",
+        "stars": 0,
+        "tagline": "",
+        "stand": "S/18",
+        "website": null,
+        "pros": [],
+        "cons": [],
+        "prices": [],
+        "style": "",
+        "recommended": ""
+      }
+    ]
+  },
+  "DEN": {
+    "info": {
+      "name": "丹宁",
+      "icon": "👖",
+      "en": "Denim"
+    },
+    "brands": [
+      {
+        "id": "[DEN]_RESOLUTE_intel",
+        "name": "RESOLUTE",
+        "category": "DEN",
+        "stars": 5,
+        "tagline": "由日本牛仔界教父林芳亨 (Yoshiyuki Hayashi) 创立，它是“这一辈子你只需要这一条牛仔裤”的极致体现。",
+        "stand": "A/25",
+        "website": "https://www.resolute.jp",
+        "pros": [
+          {
+            "title": "教父背书",
+            "desc": "林芳亨对 60 年代 Levi's 501 的深刻理解，确保了极其纯正且优化的复古版型。"
+          },
+          {
+            "title": "极致版型",
+            "desc": "不同于一般品牌，Resolute 提供多达几十种腰围与裤长的组合，力求让每个人都能找到无需改裤脚的完美合身度。"
+          },
+          {
+            "title": "绝佳色落",
+            "desc": "使用传统的穿梭织机面料，其色落（Fading）效果极其自然，被誉为“最美的蓝色”。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "版型单一",
+            "desc": "只有 710, 711, 712, 714 四个核心型号，不提供追随流行趋势的夸张设计。"
+          },
+          {
+            "title": "入门门槛",
+            "desc": "全棉且厚重的面料在初期穿着时会有显著的束缚感。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "核心系列",
+            "range": "€220 - €280"
+          }
+        ],
+        "style": "Pure Vintage (纯粹复古)、Minimalist Obsession.",
+        "recommended": "坚定的复古牛仔爱好者、追求极致合身且愿意花费几年时间养一条裤子的人。"
+      },
+      {
+        "id": "[DEN]_TRAMAROSSA_intel",
+        "name": "TRAMAROSSA",
+        "category": "DEN",
+        "stars": 4,
+        "tagline": "将定制西装的逻辑带入牛仔裤领域，凭借著名的“字母定制（Initials）”和香味纤维，成为了奢华牛仔裤的独特存在。",
+        "stand": "P/14",
+        "website": "https://www.tramarossa.it",
+        "pros": [
+          {
+            "title": "定制化体验",
+            "desc": "裤袢处可以扣上个人姓名的金属字母，这种高度的仪式感在牛仔裤界非常罕见。"
+          },
+          {
+            "title": "香氛科技",
+            "desc": "裤子自带淡淡的香味（Scented Denim），提升了拆箱与穿着时的愉悦感。"
+          },
+          {
+            "title": "顶级剪裁",
+            "desc": "不同于美式工装牛仔，其剪裁极度修身且线条流畅，完美适配意式单西。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "设计过度",
+            "desc": "对于追求纯正美式阿美咔叽（Amekaji）或极简主义的人来说，其金属部件和刺绣细节可能显得过于繁琐。"
+          },
+          {
+            "title": "受限场景",
+            "desc": "更适合优雅的城市晚宴，不适合真正的户外工作。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "核心系列",
+            "range": "€250 - €400"
+          },
+          {
+            "item": "24.7 Stretch",
+            "range": "€280 - €380"
+          }
+        ],
+        "style": "Italian Playboy (意式雅痞)、Vanity Detailer.",
+        "recommended": "喜欢通过细节彰显身份、追求极致弹力舒适度的都市精英。"
+      }
+    ]
+  },
+  "JKT": {
+    "info": {
+      "name": "单西夹克",
+      "icon": "🧥",
+      "en": "Jackets"
+    },
+    "brands": [
+      {
+        "id": "[JKT]_ORLEBAR_BROWN_intel",
+        "name": "ORLEBAR BROWN",
+        "category": "JKT",
+        "stars": 5,
+        "tagline": "将“007 邦德”式的优雅带入泳池边，是奢侈度假男装品类的开拓者与定义者。",
+        "stand": "Q/4",
+        "website": "https://www.orlebarbrown.com",
+        "pros": [
+          {
+            "title": "品类定义者",
+            "desc": "凭借“可以穿去吃午餐的泳裤”概念彻底改变了度假装市场。"
+          },
+          {
+            "title": "强大的营销背书",
+            "desc": "与 007 系列电影的长期合作及 Chanel 集团的收购背景，使其拥有顶级的品牌溢价。"
+          },
+          {
+            "title": "高频联名",
+            "desc": "与 Automobili Lamborghini, WHAM! 等联名保持了极高的社交媒体热度。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "价格虚高",
+            "desc": "核心产品主要是聚酯纤维（尼龙），溢价主要来自于设计和印花，而非面料本身。"
+          },
+          {
+            "title": "品类依赖",
+            "desc": "尽管在扩张全品类，但消费者仍主要将其认知为“泳裤品牌”。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "招牌泳裤",
+            "range": "€225 - €395"
+          },
+          {
+            "item": "度假衬衫",
+            "range": "€250 - €450"
+          },
+          {
+            "item": "Terry Polo",
+            "range": "€175 - €275"
+          }
+        ],
+        "style": "Jet-set Sophistication (名流风尚)、Riviera Chic.",
+        "recommended": "追求地中海生活方式、注重形象管理的成功男士。"
+      }
+    ]
+  },
+  "KNT": {
+    "info": {
+      "name": "高级针织",
+      "icon": "🧶",
+      "en": "Knitwear"
+    },
+    "brands": [
+      {
+        "id": "[KNT]_INIS_MEÁIN_intel",
+        "name": "INIS MEÁIN",
+        "category": "KNT",
+        "stars": 5,
+        "tagline": "位于爱尔兰最偏远群岛的\"时装孤岛\"，将古老的渔民针织纹样转化为极具当代美学的奢华肌理，是针织界的隐世艺术。",
+        "stand": "B/13",
+        "website": "https://www.inismeain.ie",
+        "pros": [
+          {
+            "title": "独有文化叙事",
+            "desc": "所有的纹样均源自阿兰群岛的石墙、波浪与传统渔民生活，赋予了产品极强的情感溢价。"
+          },
+          {
+            "title": "极致材质混纺",
+            "desc": "擅长使用亚麻混羊绒、美利奴混真丝等高端天然面料，呈现出极具层次感的粗旷美。"
+          },
+          {
+            "title": "匠心传承",
+            "desc": "坚持原产地生产，通过现代科技精确还原古代复杂手工针法，是真正的“文化遗产成衣化”。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "稀缺性与尺码",
+            "desc": "产能受限，核心爆款（如 Pub Jacket）极易售罄。尺码对亚洲或身材瘦小者可能偏大。"
+          },
+          {
+            "title": "商业能见度",
+            "desc": "极少广告，完全依赖口碑与顶级买手店的选品展示。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "羊绒/混纺毛衣",
+            "range": "€450 - €1,000"
+          },
+          {
+            "item": "基础款美利奴",
+            "range": "€250 - €450"
+          },
+          {
+            "item": "亚麻夏季款",
+            "range": "€300 - €500"
+          }
+        ],
+        "style": "Remote Island Luxe (离岛奢华)、Rugged Elegance.",
+        "recommended": "厌倦了精纺羊毛的平滑，追求厚重肌理、离岛故事和独特穿着性格的品位人士。"
+      },
+      {
+        "id": "[KNT]_PIACENZA_1733_intel",
+        "name": "PIACENZA 1733",
+        "category": "KNT",
+        "stars": 5,
+        "tagline": "意大利最古老的面料磨坊之一，是纤维艺术的保管者，更是贵重面料（如 Vicuña）的权力中心。",
+        "stand": "V/1",
+        "website": "https://www.piacenza1733.com",
+        "pros": [
+          {
+            "title": "历史底蕴",
+            "desc": "始于 1733 年，家族 14 代传承，是 Les Henokiens 成员（200 年以上家族企业组织）。"
+          },
+          {
+            "title": "顶级纤维",
+            "desc": "与 Loro Piana 并列的贵重纤维专家，在小羊驼绒（Vicuña）和高端羊绒领域拥有绝对话语权。"
+          },
+          {
+            "title": "垂直一体化",
+            "desc": "从染坊到织布到成品针织完全由 Pollone 总部直联，品质无懈可击。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "零售端扩张慢",
+            "desc": "作为一个面料磨坊巨头，其成衣品牌化进程相对稳健，在普通消费市场的声量稍轻。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "羊绒衫",
+            "range": "€500 - €1,200"
+          },
+          {
+            "item": "奢华围巾",
+            "range": "€150 - €500"
+          }
+        ],
+        "style": "Timeless Grandeur (永恒庄重)、Noble Fibers.",
+        "recommended": "对面料有极致生理性病态追求的资深藏家与老牌精英。"
+      },
+      {
+        "id": "[KNT]_SVEVO_intel",
+        "name": "SVEVO PARMA",
+        "category": "KNT",
+        "stars": 5,
+        "tagline": "集百年匠心与现代黑科技于一体的奢华针织标杆，那口标志性的\"后腰锁眼\"是其身份的唯一勋章。",
+        "stand": "S/7",
+        "website": "https://www.svevo.com",
+        "pros": [
+          {
+            "title": "极高手工占比",
+            "desc": "22 道生产工序中超过一半由手工完成。"
+          },
+          {
+            "title": "黑科技融合",
+            "desc": "6TLK 项目将碳纤维与纱线结合，实现温控、屏蔽电磁波及防水防风，远超传统针织界限。"
+          },
+          {
+            "title": "定制级生产",
+            "desc": "作为 Kiton 占股 60% 的战略伙伴，为其提供最顶尖的针织制造支持。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "品牌声量",
+            "desc": "长期服务于一线奢侈品后台，自身品牌在大众市场的认知度相对集中在资深买家圈。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "基础款针织",
+            "range": "€500 - €900"
+          },
+          {
+            "item": "黑科技/复杂工艺款",
+            "range": "€1,500 - €4,000"
+          }
+        ],
+        "style": "TechnoSartorial (技术萨托利尔)、Discreet Luxury.",
+        "recommended": "厌恶夸张 Logo，但对针织品的穿着体感、功能性与工艺细节有极致要求的藏家。"
+      },
+      {
+        "id": "[KNT]_GRAN_SASSO_intel",
+        "name": "GRAN SASSO",
+        "category": "KNT",
+        "stars": 4,
+        "tagline": "以“品质高于外表”为核心理念，通过垂直化的全链条生产，提供足以挑战一线奢侈大牌品质、但价格却异常亲民的顶级针织产品。",
+        "stand": "V/23",
+        "website": "https://www.gransasso.it",
+        "pros": [
+          {
+            "title": "极致垂直化",
+            "desc": "从选纱、染色到成品包装全部在意大利自有工厂完成，成本控制与质量把控达到极致平衡。"
+          },
+          {
+            "title": "面料宽度",
+            "desc": "涵盖了从极致轻薄的埃及棉、精纺美利奴羊毛到顶级的蒙古羊绒，品类极其丰富。"
+          },
+          {
+            "title": "零负担审美",
+            "desc": "去 Logo 化设计，专注于剪裁与纹理，是“静奢风”（Quiet Luxury）的最佳平替与补充。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "品牌附加值较弱",
+            "desc": "虽然品质过硬，但在品牌文化渲染和潮流引领方面相对传统，缺乏社交媒体“爆款”属性。"
+          },
+          {
+            "title": "分销渠道繁杂",
+            "desc": "由于其产销量极大，分销网络广泛，导致在某些地区的定价体系存在波动。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "美利奴羊毛衫",
+            "range": "€150 - €300"
+          },
+          {
+            "item": "顶级羊绒衫",
+            "range": "€400 - €800"
+          },
+          {
+            "item": "针织 Polo/短袖",
+            "range": "€120 - €220"
+          }
+        ],
+        "style": "Rational Quality (理性品质)、Everyday Luxury.",
+        "recommended": "追求实穿性、对纤维材质极度敏感，且不愿为品牌营销溢价支付过多，推崇“低调做人，高调做事”哲学的专业人士。"
+      }
+    ]
+  },
+  "OWR": {
+    "info": {
+      "name": "外套大衣",
+      "icon": "🧣",
+      "en": "Outerwear"
+    },
+    "brands": [
+      {
+        "id": "[OWR]_MANIFATTURA_CECCARELLI_intel",
+        "name": "MANIFATTURA CECCARELLI",
+        "category": "OWR",
+        "stars": 5,
+        "tagline": "融合了美式越野精神（Filson 背景）与意式极致工艺，以打蜡棉与处女羊毛，打造出足以“传世”的硬核户外装。",
+        "stand": "A/20",
+        "website": "https://www.manifatturaceccarelli.com",
+        "pros": [
+          {
+            "title": "硬核材质",
+            "desc": "选用 Halley Stevensons 蜡棉、顶级处女羊毛（Virgin Wool）和 Bemberg 里衬，质感沉稳且极度耐操。"
+          },
+          {
+            "title": "功能美学",
+            "desc": "设计灵感源自亚平宁山脉的原生态生活，防风、防水且保暖性能卓越，是真正意义上的“功能性裁缝”。"
+          },
+          {
+            "title": "传世价值",
+            "desc": "创始人 Giuliano Ceccarelli 的设计哲学是“做一辈子都不会穿坏的衣服”，产品具有极强的衰老美感。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "重量感",
+            "desc": "由于大量使用打蜡棉和厚重羊毛，成衣重量较重，初次穿着需要一定的“磨合期”。"
+          },
+          {
+            "title": "受众面较窄",
+            "desc": "风格偏向 Rugged Gentleman (硬核绅士)，对追求轻量化或商务精致感的受众吸引力较小。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "帕克大衣/厚夹克",
+            "range": "€600 - €1,100"
+          },
+          {
+            "item": "重装衬衫",
+            "range": "€300 - €450"
+          },
+          {
+            "item": "背心/附件",
+            "range": "€200 - €350"
+          }
+        ],
+        "style": "Rugged Gentleman (硬核绅士)、Alpine Heritage.",
+        "recommended": "户外运动爱好者，对产品质量有极致“偏执”的藏家，以及追求经典美工装风格的男士。"
+      },
+      {
+        "id": "[OWR]_TATRAS_intel",
+        "name": "TATRAS",
+        "category": "OWR",
+        "stars": 4,
+        "tagline": "将波兰羽绒的性能与意大利的剪裁设计完美融合，是都市轻商务羽绒的代言人。",
+        "stand": "T/1",
+        "website": "https://www.tatras-official.com",
+        "pros": [
+          {
+            "title": "极致收腰",
+            "desc": "改变了羽绒服“臃肿”的刻板印象，其女装及男装收腰版型在亚洲市场极受欢迎。"
+          },
+          {
+            "title": "顶级填充",
+            "desc": "选用波兰白鹅绒，具备极高的蓬松度（Fill Power）与保暖效能。"
+          },
+          {
+            "title": "面料光泽",
+            "desc": "标志性的亮面或哑光技术绸缎面料提供了极强的“高级感”视觉反馈。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "品牌年轻度",
+            "desc": "相比 Loro Piana 或 Moncler，历史底蕴稍显薄弱，尚未形成稳固的二手溢价。"
+          },
+          {
+            "title": "垂直穿透力",
+            "desc": "主要在亚洲（尤其是日本）和欧洲大城市流行，在全球二线城市的认知度有待提高。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "核心羽绒系列",
+            "range": "€800 - €1,400"
+          },
+          {
+            "item": "针织/T 恤",
+            "range": "€150 - €350"
+          }
+        ],
+        "style": "Urban Luxury (都市奢华)、Sharp Silhouette.",
+        "recommended": "追求修身剪裁、厌倦传统派克服、需要在商务场合穿着羽绒服的人士。"
+      },
+      {
+        "id": "[OWR]_KIRED_intel",
+        "name": "[OWR] KIRED",
+        "category": "OWR",
+        "stars": 0,
+        "tagline": "",
+        "stand": "T/2",
+        "website": null,
+        "pros": [],
+        "cons": [],
+        "prices": [],
+        "style": "",
+        "recommended": ""
+      },
+      {
+        "id": "[OWR]_MACKINTOSH_intel",
+        "name": "[OWR] MACKINTOSH",
+        "category": "OWR",
+        "stars": 0,
+        "tagline": "",
+        "stand": "P/20",
+        "website": null,
+        "pros": [],
+        "cons": [],
+        "prices": [],
+        "style": "",
+        "recommended": ""
+      },
+      {
+        "id": "[OWR]_PAUL_&_SHARK_intel",
+        "name": "[OWR] PAUL",
+        "category": "OWR",
+        "stars": 0,
+        "tagline": "",
+        "stand": "K/18",
+        "website": null,
+        "pros": [],
+        "cons": [],
+        "prices": [],
+        "style": "",
+        "recommended": ""
+      }
+    ]
+  },
+  "SHI": {
+    "info": {
+      "name": "衬衫",
+      "icon": "👕",
+      "en": "Shirts"
+    },
+    "brands": [
+      {
+        "id": "[SHI]_XACUS_intel",
+        "name": "XACUS",
+        "category": "SHI",
+        "stars": 4,
+        "tagline": "将维琴察（Vicenza）的工艺传统与现代快节奏商务需求完美融合，其“Active-Shirt”系列是差旅男装的范本。",
+        "stand": "N/1",
+        "website": "https://www.xacus.com",
+        "pros": [
+          {
+            "title": "技术面料先驱",
+            "desc": "旗下的 Active-shirt ( menggunakan面料如聚酰胺) 提供极佳的弹力、透气以及免熨烫性能。"
+          },
+          {
+            "title": "卓越版型",
+            "desc": "提供从 Super Slim 到 Regular 的精准版型矩阵，非常契合现代商务精英的审美。"
+          },
+          {
+            "title": "供应链优势",
+            "desc": "产地直控，在保持意大利制造（Made in Italy）标签的同时，价格控制非常出色。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "品牌独特性",
+            "desc": "在顶级手工衬衫（如 Fray, Anna Matuozzo）面前，工艺细节（如手工锁眼）相对简化。"
+          },
+          {
+            "title": "同质化竞争",
+            "desc": "面临 Albini 旗下品牌的直接市场挤压。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "商务系列",
+            "range": "€130 - €180"
+          },
+          {
+            "item": "Active-Shirt",
+            "range": "€140 - €190"
+          }
+        ],
+        "style": "Dynamic Professional (活力商务)、Modern Essential.",
+        "recommended": "经常需要跨国出差、追求面料科技感且对打理成本敏感的职业经理人。"
+      },
+      {
+        "id": "[SHI]_MAZZARELLI_intel",
+        "name": "[SHI] MAZZARELLI",
+        "category": "SHI",
+        "stars": 0,
+        "tagline": "",
+        "stand": "S/13",
+        "website": null,
+        "pros": [],
+        "cons": [],
+        "prices": [],
+        "style": "",
+        "recommended": ""
+      }
+    ]
+  },
+  "SHO": {
+    "info": {
+      "name": "鞋履",
+      "icon": "👞",
+      "en": "Shoes"
+    },
+    "brands": [
+      {
+        "id": "[SHO]_ALDEN_intel",
+        "name": "ALDEN",
+        "category": "SHO",
+        "stars": 5,
+        "tagline": "美国新英格兰手工鞋履的最后守望者，其马臀皮（Shell Cordovan）产品在全球范围内拥有邪教般的追捧者。",
+        "stand": "E/8",
+        "website": "https://www.aldenshoe.com",
+        "pros": [
+          {
+            "title": "顶级皮革",
+            "desc": "Horween 全球最大的马臀皮客户，皮质光泽与耐用度极高。"
+          },
+          {
+            "title": "独家楦型",
+            "desc": "Modified Last 等针对足部矫正研发的楦型，兼顾优雅与极致舒适度。"
+          },
+          {
+            "title": "传世价值",
+            "desc": "固特异缝制（Goodyear Welted）结合顶级手工，经久耐穿，越穿越契合脚型。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "品质控制波动",
+            "desc": "虽为高溢价产品，但偶有外观瑕疵或细节处理不均的投诉。"
+          },
+          {
+            "title": "传统审美",
+            "desc": "某些楦型（Last）被认为过于笨重（Stodgy），不够现代纤细。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "马臀皮鞋履",
+            "range": "€800 - €1,200"
+          },
+          {
+            "item": "牛皮鞋履",
+            "range": "€600 - €850"
+          }
+        ],
+        "style": "American Ivy (常春藤风)、Indestructible Heritage.",
+        "recommended": "追求坚固耐用、美式硬核绅装风格且愿意为时间价值买单的男士。"
+      },
+      {
+        "id": "[SHO]_PAOLO_SCAFORA_intel",
+        "name": "PAOLO SCAFORA NAPOLI",
+        "category": "SHO",
+        "stars": 5,
+        "tagline": "每一双鞋都是一件可穿戴的艺术品，以其标志性的那不勒斯三叉戟标志和极致的手工上色（Patina）闻名于世。",
+        "stand": "V/5",
+        "website": "https://www.paoloscaforanapoli.it",
+        "pros": [
+          {
+            "title": "极致手工",
+            "desc": "坚持老派的手工拉线、手工上色和独有的那不勒斯结构，细节丰富度令人叹为观止。"
+          },
+          {
+            "title": "辨识度极高",
+            "desc": "夸张的挪威缝、精美的楦型设计以及独具匠心的足弓支撑，使其在社交圈一眼即识。"
+          },
+          {
+            "title": "高度定制化",
+            "desc": "提供极高自由度的 MTO（订制）服务，几乎能满足买家对皮革与配色的所有幻想。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "价格门槛",
+            "desc": "产能极低，价格处于成衣鞋类的顶端。"
+          },
+          {
+            "title": "维护成本",
+            "desc": "昂贵的皮革和精细的 Patina 需要非常专业的护理，不适合粗放使用。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "RTW 皮鞋",
+            "range": "€1,200 - €2,500"
+          },
+          {
+            "item": "奢华运动鞋",
+            "range": "€600 - €900"
+          }
+        ],
+        "style": "Peacock Elegance (华丽孔雀)、Neapolitan Mastery.",
+        "recommended": "已经拥有了 Lobb 和 Green，正在寻找更具个性、更具艺术表现力的顶级藏家。"
+      },
+      {
+        "id": "[SHO]_PARABOOT_intel",
+        "name": "PARABOOT",
+        "category": "SHO",
+        "stars": 5,
+        "tagline": "粗旷与优雅的完美平衡，凭借独特的橡胶底工艺和挪威缝（Norwegian Welt）结构，在“城市工装”与“复古绅装”中双线封神。",
+        "stand": "F/7",
+        "website": "https://www.paraboot.com",
+        "pros": [
+          {
+            "title": "全产业链闭环",
+            "desc": "全球极少数坚持自己生产橡胶底的皮鞋品牌，脚感舒适度远超传统皮底鞋。"
+          },
+          {
+            "title": "极致耐造",
+            "desc": "挪威缝工艺使其具备卓越的防水性能，即便是在极端天气下也能保持优雅。"
+          },
+          {
+            "title": "潮流属性",
+            "desc": "从时尚博主到资深藏家，Michael 和 Chambord 鞋款已成为无法回避的殿堂级单品。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "自重较大",
+            "desc": "橡胶底与重磅皮革导致鞋体较沉，不适合追求极致轻盈的人。"
+          },
+          {
+            "title": "磨合期",
+            "desc": "部分鞋款初期皮革较硬，需要一定时间的 Break-in。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "经典鞋款 (Michael/Chambord)",
+            "range": "€450 - €550"
+          },
+          {
+            "item": "靴子",
+            "range": "€500 - €700"
+          },
+          {
+            "item": "凉鞋 (Pacific)",
+            "range": "€250 - €350"
+          }
+        ],
+        "style": "Rugged Sophistication (硬核儒雅)、Franco-Rugged.",
+        "recommended": "需要应对多种天气、追求一双鞋穿十年的实用主义美学派。"
+      },
+      {
+        "id": "[SHO]_DOUCAL'S_intel",
+        "name": "DOUCAL'S",
+        "category": "SHO",
+        "stars": 4,
+        "tagline": "诞生于马尔凯大区的鞋履世家，以“像球鞋一样舒服的正装鞋”为目标，成功将传统意式轻盈感注入了严谨的英伦鞋楦之中。",
+        "stand": "R/1",
+        "website": "https://www.doucals.com",
+        "pros": [
+          {
+            "title": "极致舒适",
+            "desc": "引入了记忆泡沫中底和活性炭涂层，极大地缓解了传统固特异正装鞋的“板脚”感，实现开箱即穿。"
+          },
+          {
+            "title": "风格平衡",
+            "desc": "既拥有英式鞋履的稳重廓形，又保留了意大利手工鞋特有的柔软皮料与轻质大底。"
+          },
+          {
+            "title": "商业灵活性",
+            "desc": "极快的设计开发周期，使其能迅速将 Pitti Uomo 展上的流行元素转化到量产产品中。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "传统制法争议",
+            "desc": "为了追求舒适度和成本，部分产品未使用传统的固特异缝制，这对于“重装鞋玩家”来说可能不够硬核。"
+          },
+          {
+            "title": "品牌溢价稳定性",
+            "desc": "在快速扩张的过程中，面临某些专业鞋履品牌的价格下压挑战。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "正装皮鞋/靴子",
+            "range": "€350 - €550"
+          },
+          {
+            "item": "麂皮乐福鞋",
+            "range": "€300 - €450"
+          },
+          {
+            "item": "真皮包袋/腰带",
+            "range": "€150 - €350"
+          }
+        ],
+        "style": "Cosmopolitan Elegance (大都会优雅)、Modern Commuter.",
+        "recommended": "需要在正式场合保持专业形象，但由于职业性质需要长时间行走/站立，极度看重鞋履舒适度的现代绅士。"
+      },
+      {
+        "id": "[SHO]_SANDERS_intel",
+        "name": "SANDERS",
+        "category": "SHO",
+        "stars": 4,
+        "tagline": "凭借其著名的“Hi-Top”绉胶底靴（Steve McQueen 同款），Sanders 证明了英国传统鞋履也可以非常时髦且极度舒适。",
+        "stand": "E/14",
+        "website": "https://www.sanders-uk.com",
+        "pros": [
+          {
+            "title": "标志性单品",
+            "desc": "Sanders Hi-Top (Playboy boot) 在男装历史上拥有不可撼动的地位，是所有“硬汉风格”爱好者的必备。"
+          },
+          {
+            "title": "军工品质",
+            "desc": "作为英国国防部的长期供应商，其耐用程度和工艺可靠性毋庸置疑。"
+          },
+          {
+            "title": "超高性价比",
+            "desc": "相比 Church's 或 Crocket & Jones，Sanders 的价格更为亲民，同时保持了 Made in England 的纯正血统。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "设计迭代慢",
+            "desc": "作为一个高度依赖经典款的品牌，其在追求新鲜感的快时尚面前吸引力有限。"
+          },
+          {
+            "title": "舒适度断层",
+            "desc": "部分正装皮鞋系列仍然需要较长的磨合期，不如其绉胶底系列友好。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "Hi-Top 靴子",
+            "range": "€250 - €320"
+          },
+          {
+            "item": "军用系列皮鞋",
+            "range": "€280 - €380"
+          }
+        ],
+        "style": "Stealth Heritage (低调遗产)、Military Smart.",
+        "recommended": "喜欢 Steve McQueen 风格、追求纯正英国制造但预算相对理性的消费者。"
+      }
+    ]
+  },
+  "SUT": {
+    "info": {
+      "name": "精裁西装",
+      "icon": "👔",
+      "en": "Suits"
+    },
+    "brands": [
+      {
+        "id": "[SUT]_BRUNELLO_CUCINELLI_intel",
+        "name": "BRUNELLO CUCINELLI",
+        "category": "SUT",
+        "stars": 5,
+        "tagline": "\"羊绒之王\"，以人本资本主义（Humanistic Capitalism）为核心的权力着装典范，是 Pitti Uomo 的精神图腾。",
+        "stand": "R/2",
+        "website": "https://www.brunellocucinelli.com",
+        "pros": [
+          {
+            "title": "极致面料",
+            "desc": "以稀有羊绒（Cashmere）闻名，100% 意大利手工制造，工艺无可挑剔。"
+          },
+          {
+            "title": "品牌忠诚度",
+            "desc": "独特的\"Solomeo\"文化输出与极致的客户服务（Casa Cucinelli），建立起极高的情感护城河。"
+          },
+          {
+            "title": "抗风险能力",
+            "desc": "极强的定价权，在奢侈品市场波动中依然保持双位数增长。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "创始人依赖",
+            "desc": "品牌灵魂高度依赖 Brunello 个人形象。"
+          },
+          {
+            "title": "价格敏感度",
+            "desc": "极高的门槛使受众极窄，对新富阶层的拓展较保守。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "羊绒衫",
+            "range": "€1,200 - €3,500"
+          },
+          {
+            "item": "套装",
+            "range": "€4,000 - €8,000"
+          },
+          {
+            "item": "配饰",
+            "range": "€400 - €1,500"
+          }
+        ],
+        "style": "Quiet Luxury (老钱风)、Humanistic Elegance.",
+        "recommended": "追求精神契合与极致舒适的精英政商人士。"
+      },
+      {
+        "id": "[SUT]_GABRIELE_PASINI_intel",
+        "name": "GABRIELE PASINI",
+        "category": "SUT",
+        "stars": 5,
+        "tagline": "将那不勒斯温情剪裁与伦敦萨维尔街的严谨、以及布鲁克林的叛逆完美融合，那枚标志性的“骷髅头”胸针是其挑战传统的图腾。",
+        "stand": "T/21",
+        "website": "https://www.gabrielepasini.com",
+        "pros": [
+          {
+            "title": "视觉冲击力",
+            "desc": "极具辨识度的面料组合与图案应用（如大胆的格纹、巴洛克风格花纹），在传统男装中脱颖而出。"
+          },
+          {
+            "title": "顶级供应链",
+            "desc": "与顶级男装集团 Lardini 和 Lubiam 的深度合作，确保了产品在量产阶段依然保持手工定制级的工艺水准。"
+          },
+          {
+            "title": "独到廓形",
+            "desc": "标志性的宽驳头西装与贴合身形的立体剪裁，被誉为男士的“第二层皮肤”，极具雕塑感。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "受众人群相对分众",
+            "desc": "其风格极其强烈甚至带有某种“攻击性”，不适合低调、保守的商务场景。"
+          },
+          {
+            "title": "价格门槛",
+            "desc": "属于典型的奢侈品档位，溢价主要源于设计师的艺术灵魂与顶级意产背书。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "套装/大衣",
+            "range": "€900 - €2,000"
+          },
+          {
+            "item": "衬衫",
+            "range": "€250 - €450"
+          },
+          {
+            "item": "围巾/配饰",
+            "range": "€100 - €300"
+          }
+        ],
+        "style": "Gothic Sartorial (哥特式萨托利尔)、The Artistic Revolutionary.",
+        "recommended": "对审美有极致主见，希望通过服装表达叛逆灵魂，且对意式手工艺有深厚情结的创意行业领袖。"
+      },
+      {
+        "id": "[SUT]_RING_JACKET_intel",
+        "name": "RING JACKET",
+        "category": "SUT",
+        "stars": 5,
+        "tagline": "完美融合了萨托利尔传统与日本工匠精神，其 Balloon 结构面料与独特的“软结构”剪裁已成为全球男装圈的邪典偶像。",
+        "stand": "H/10",
+        "website": "https://www.ringjacket.co.jp",
+        "pros": [
+          {
+            "title": "版型魔术",
+            "desc": "专为亚洲身形优化，即便无衬结构（Spalla Camicia）也能展现挺括的力量感。"
+          },
+          {
+            "title": "面料研发",
+            "desc": "与 VBC, Carlo Barbera 深度合作开发独家面料（如 Balloon 羊毛），兼顾透气感与回弹性。"
+          },
+          {
+            "title": "性价比极高",
+            "desc": "在 Full Canvas（全毛芯）成衣领域，其工艺水准直逼甚至超越部分意大利一线大厂，但价格更具竞争力。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "产能限制",
+            "desc": "坚持在日本大阪工厂生产，导致全球核心码段经常断货。"
+          },
+          {
+            "title": "渠道控制",
+            "desc": "在欧美主要通过 The Armoury 等高端买手店，零售网络相对封闭。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "成衣单西",
+            "range": "€800 - €1,500"
+          },
+          {
+            "item": "全毛芯西服套装",
+            "range": "€1,200 - €2,800"
+          },
+          {
+            "item": "针织衫",
+            "range": "€200 - €450"
+          }
+        ],
+        "style": "Sartorial Neo-Classic (新经典萨托利尔)、Invisible Elegance.",
+        "recommended": "厌倦了商业大牌、追求极致工艺与合身度的真正西装爱好者。"
+      },
+      {
+        "id": "[SUT]_BELVEST_intel",
+        "name": "[SUT] BELVEST",
+        "category": "SUT",
+        "stars": 4,
+        "tagline": "意大利西装行业的无名基石，以\"软肩\"工艺与 Jacketinthebox® 改变了现代绅装的旅行体验。",
+        "stand": "N/9",
+        "website": "https://www.belvest.com",
+        "pros": [
+          {
+            "title": "软肩工艺 (Soft Shoulder)",
+            "desc": "市场公认的最优软肩之一，舒适度可与 Kiton 媲美。"
+          },
+          {
+            "title": "面料优势",
+            "desc": "拥有极深的历史面料库，常年使用 Super 200s, Vicuña 等顶级纤维。"
+          },
+          {
+            "title": "创新",
+            "desc": "专利产品 Jacketinthebox® 是全球最著名的可折叠、免熨烫高端单西。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "品牌隐匿性",
+            "desc": "被称为\"Well-kept secret\"，相比其代工的名气，品牌直营的曝光度偏低。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "西装套装",
+            "range": "€2,500 - €4,000"
+          },
+          {
+            "item": "单西夹克",
+            "range": "€1,800 - €2,800"
+          }
+        ],
+        "style": "Sartorial Intelligence (理智奢华)、Traveler's Luxury.",
+        "recommended": "频繁旅行的精英高管，重视舒适性与材料稀缺性多过 Logo 的人群。"
+      },
+      {
+        "id": "[SUT]_CARUSO_intel",
+        "name": "CARUSO",
+        "category": "SUT",
+        "stars": 4,
+        "tagline": "\"Fine, fine tailoring\" 的代名词，将顶级 B2B 制造能力转化为极具性价比的意式优雅品牌。",
+        "stand": "Q/1",
+        "website": "https://www.carusomenswear.com",
+        "pros": [
+          {
+            "title": "研发能力",
+            "desc": "拥有 30 人全职研发团队，每年产出 4,000 件原型，对面料与剪裁的研究极深。"
+          },
+          {
+            "title": "工业+工艺",
+            "desc": "完美结合了现代工业的精准与那不勒斯传统的精手工（全毛衬工艺）。"
+          },
+          {
+            "title": "性价比",
+            "desc": "提供与顶级大牌（Tom Ford, Dior）同级别的制造标准，但价格极具竞争力。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "大众知名度",
+            "desc": "长期深耕 B2B 领域（曾为 Tom Ford, Lanvin 代工），零售端大众品牌认知度尚在爬坡期。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "西装套装",
+            "range": "€1,100 - €2,400"
+          },
+          {
+            "item": "夹克/单西",
+            "range": "€800 - €1,600"
+          },
+          {
+            "item": "T恤/轻便装",
+            "range": "€150 - €400"
+          }
+        ],
+        "style": "Playful Elegance (活力优雅)、Industrial Sartorial.",
+        "recommended": "懂行的绅装老饕，追求极致面料与利落剪裁的性价比之选。"
+      },
+      {
+        "id": "[SUT]_SARTORIO_intel",
+        "name": "SARTORIO NAPOLI",
+        "category": "SUT",
+        "stars": 4,
+        "tagline": "Kiton 旗下的先锋品牌，完美继承了 Neapolitan 的正统血脉，但更偏向年轻化、运动化的现代剪裁。",
+        "stand": "S/1",
+        "website": "https://www.sartorio.store",
+        "pros": [
+          {
+            "title": "Kiton 背书",
+            "desc": "共享 Kiton 的顶级面料研发能力与质量控制体系。"
+          },
+          {
+            "title": "纯正那不勒斯风",
+            "desc": "无结构肩膀、手工扣眼、珍珠母扣，细节处尽显萨托利尔艺术。"
+          },
+          {
+            "title": "风格平衡",
+            "desc": "在传统套装（Formal）与精致运动装（Sporty）之间找到了完美的都市平衡点。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "市场重叠",
+            "desc": "与母品牌 Kiton 或竞品 Isaia 在某些价格区间存在微妙的竞争关系。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "西装套装",
+            "range": "€1,200 - €4,500"
+          },
+          {
+            "item": "单西夹克",
+            "range": "€1,000 - €3,000"
+          }
+        ],
+        "style": "Neapolitan Sophistication (那不勒斯雅致)、Modern Sartorial.",
+        "recommended": "希望穿出那不勒斯神韵，同时追求面料质感与色彩灵动的进阶绅装玩家。"
+      }
+    ]
+  },
+  "TRO": {
+    "info": {
+      "name": "裤装",
+      "icon": "👖",
+      "en": "Trousers"
+    },
+    "brands": [
+      {
+        "id": "[TRO]_MARCO_PESCAROLO_intel",
+        "name": "MARCO PESCAROLO NAPOLI",
+        "category": "TRO",
+        "stars": 5,
+        "tagline": "将顶级羊绒面料与精湛的那不勒斯剪裁缝制在一起，它是“那些穿 Loro Piana 的人”最喜欢的裤装搭配。",
+        "stand": "N/3",
+        "website": "https://www.marcopescarolo.it",
+        "pros": [
+          {
+            "title": "顶级面料",
+            "desc": "只使用来自 Kiton 或 Loro Piana 等级别的顶级天然纤维，手感极其细腻。"
+          },
+          {
+            "title": "标志性细节",
+            "desc": "裤腰内里的精美刺绣、手工缝制的扣眼以及那不勒斯标志的面具标志。"
+          },
+          {
+            "title": "舒适度",
+            "desc": "针对高端人群的需求，版型在保持修长的同时也提供了极佳的运动空间。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "极度昂贵",
+            "desc": "仅就裤装而言，其价格甚至可以买到其他品牌的整套西装。"
+          },
+          {
+            "title": "护理要求",
+            "desc": "顶级羊绒和桑蚕丝混纺面料非常娇贵，基本只能干洗。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "核心羊毛裤",
+            "range": "€400 - €650"
+          },
+          {
+            "item": "纯羊绒/混合丝",
+            "range": "€800 - €1,200"
+          },
+          {
+            "item": "奢华牛仔",
+            "range": "€350 - €500"
+          }
+        ],
+        "style": "Quiet Luxury (松弛感奢华)、Neapolitan Modernity.",
+        "recommended": "追求极致触感、不希望别人一眼看出品牌但对细节有自恋式追求的绅士。"
+      }
+    ]
+  },
+  "WTC": {
+    "info": {
+      "name": "腕表",
+      "icon": "⌚",
+      "en": "Watches"
+    },
+    "brands": [
+      {
+        "id": "[WTC]_UNIMATIC_intel",
+        "name": "UNIMATIC",
+        "category": "WTC",
+        "stars": 4,
+        "tagline": "将意大利工业设计与硬核潜水性能结合，以其标志性的“无 Logo”冷峻美学，成为了时尚圈最受推崇的独立腕表品牌。",
+        "stand": "F/10",
+        "website": "https://www.unimaticwatches.com",
+        "pros": [
+          {
+            "title": "独特美学",
+            "desc": "极致的极简主义设计，去除了表盘上不必要的繁琐信息，视觉冲击力极强。"
+          },
+          {
+            "title": "稀缺性",
+            "desc": "采用限量生产模式（Limited Edition），每一款表都有独立编号，具有不俗的收藏和二级市场潜力。"
+          },
+          {
+            "title": "跨界能力",
+            "desc": "能够轻松驾驭从潜水服到西装外套的转换，是目前最“时尚”的工具表。"
+          }
+        ],
+        "cons": [
+          {
+            "title": "机芯定位",
+            "desc": "主要使用 Seiko 或 Sellita 等通用机芯，对于追求自研机芯的资深表友来说，性价比略显尴尬。"
+          },
+          {
+            "title": "抢购困难",
+            "desc": "热销系列往往在几分钟内售罄，获取渠道相对单一。"
+          }
+        ],
+        "prices": [
+          {
+            "item": "核心精钢款",
+            "range": "€600 - €900"
+          },
+          {
+            "item": "限量联名款",
+            "range": "€1,000 - €1,800"
+          }
+        ],
+        "style": "Brutalist Design (粗犷主义设计)、Minimalist Tech.",
+        "recommended": "追求个性化审美、讨厌传统奢侈表虚荣心、注重穿搭整体感的创意人士。"
+      }
+    ]
+  }
+}

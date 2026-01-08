@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pitti Uomo 109 · Exhibition Guide</title>
+    <meta name="description"
+        content="Hand-drawn style exhibition guide for Pitti Uomo 109, Florence 2026. 56 curated menswear brands.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Noto+Sans+SC:wght@400;500;700&family=Inter:wght@400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+
+<body>
+    <!-- 纸张纹理背景 -->
+    <div class="paper-texture"></div>
+
+    <!-- 语言切换 -->
+    <div class="lang-switch">
+        <button class="lang-btn active" data-lang="zh">中文</button>
+        <button class="lang-btn" data-lang="en">EN</button>
+    </div>
+
+    <!-- 标题区 -->
+    <header class="hero">
+        <div class="hero-compass">🧭</div>
+        <h1 class="hero-title">
+            <span class="sketch-underline">Pitti Uomo 109</span>
+        </h1>
+        <p class="hero-subtitle" data-i18n="subtitle">手绘逛展指南 · Firenze 2026</p>
+        <div class="hero-stats">
+            <span class="stat-badge">📍 <span data-i18n="brands-count">56 个品牌</span></span>
+            <span class="stat-badge">🏷️ <span data-i18n="categories-count">10 个品类</span></span>
+            <span class="stat-badge">⭐ <span data-i18n="curated">精选推荐</span></span>
+        </div>
+    </header>
+
+    <!-- 品类目录 -->
+    <nav class="category-nav">
+        <div class="nav-title">📂 <span data-i18n="quick-nav">快速导航</span></div>
+        <div class="nav-links" id="navLinks"></div>
+    </nav>
+
+    <!-- 品牌展示区 -->
+    <main class="content" id="content">
+        <!-- 动态填充 -->
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <p>🖊️ Handcrafted with ❤️ for Pitti Uomo 109</p>
+        <p class="footer-note" data-i18n="footer-tip">逛展愉快，记得带好舒适的鞋子！</p>
+    </footer>
+
+    <script src="app.js"></script>
+</body>
+
+</html>
